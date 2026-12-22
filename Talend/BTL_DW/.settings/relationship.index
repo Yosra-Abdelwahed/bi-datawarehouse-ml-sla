@@ -1,0 +1,208 @@
+[ {
+  "baseItem" : {
+    "id" : "_22e8oJDCEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_agency",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_cause",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_date",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_priority_sla",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_technician",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_6kYPAI8zEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA - sa_cause",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_7IXbsJI6EfGQAefevy2GiA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_agency",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_application",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_cause",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_date",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_priority_sla",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_technician",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA - sa_incident",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_Ar-hYI8eEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA - sa_agency",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_BOqI0JCsEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_technician",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA - sa_technician",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_b3-4MJCpEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA - dim_team",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA - sa_team",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_clOeMI80EfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_je4lAI8xEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA - sa_application",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_kOs9cJCnEfGbzZRbWnrszA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_hBCfAI8wEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zi7xEI8pEfGbzZRbWnrszA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+} ]

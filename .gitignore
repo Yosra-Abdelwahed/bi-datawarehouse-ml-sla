@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Airflow
+airflow/logs/
+airflow/config/
+airflow/models/
+airflow/outputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sauvegardes SQL Server
+*.bak
+*.mdf
+*.ldf
